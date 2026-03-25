@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- BACKGROUND -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#040814"/>
+
+    <!-- ☁ CLOUDS -->
+    <ImageView android:id="@+id/cloud1" android:layout_width="300dp" android:layout_height="150dp" android:src="@drawable/cloud" android:layout_gravity="top|start"/>
+    <ImageView android:id="@+id/cloud2" android:layout_width="320dp" android:layout_height="160dp" android:src="@drawable/cloud" android:layout_gravity="top|end"/>
+    <ImageView android:id="@+id/cloud3" android:layout_width="280dp" android:layout_height="140dp" android:src="@drawable/cloud" android:layout_gravity="top|center"/>
+    <ImageView android:id="@+id/cloud4" android:layout_width="250dp" android:layout_height="130dp" android:src="@drawable/cloud" android:layout_gravity="top|start" android:translationY="100dp"/>
+    <ImageView android:id="@+id/cloud5" android:layout_width="260dp" android:layout_height="140dp" android:src="@drawable/cloud" android:layout_gravity="top|end" android:translationY="120dp"/>
+    <ImageView android:id="@+id/cloud6" android:layout_width="260dp" android:layout_height="140dp" android:src="@drawable/cloud" android:layout_gravity="top|center" android:translationY="70dp"/>
+    <ImageView
+        android:id="@+id/cloud7"
+        android:layout_width="280dp"
+        android:layout_height="150dp"
+        android:src="@drawable/cloud"
+        android:layout_gravity="top|start"
+        android:translationY="80dp"/>
+    <!-- 🌧 RAIN -->
+    <com.airbnb.lottie.LottieAnimationView android:id="@+id/rain1" android:layout_width="match_parent" android:layout_height="250dp" app:lottie_rawRes="@raw/rain" app:lottie_autoPlay="true" app:lottie_loop="true"/>
+    <com.airbnb.lottie.LottieAnimationView android:id="@+id/rain2" android:layout_width="match_parent" android:layout_height="250dp" android:translationY="200dp" app:lottie_rawRes="@raw/rain" app:lottie_autoPlay="true" app:lottie_loop="true"/>
+    <com.airbnb.lottie.LottieAnimationView android:id="@+id/rain3" android:layout_width="match_parent" android:layout_height="250dp" android:translationY="400dp" app:lottie_rawRes="@raw/rain" app:lottie_autoPlay="true" app:lottie_loop="true"/>
+    <com.airbnb.lottie.LottieAnimationView android:id="@+id/rain4" android:layout_width="match_parent" android:layout_height="250dp" android:translationY="600dp" app:lottie_rawRes="@raw/rain" app:lottie_autoPlay="true" app:lottie_loop="true"/>
+
+    <!-- ⚡ FLASH -->
+    <View
+        android:id="@+id/flashView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FFFFFF"
+        android:alpha="0"/>
+
+    <!-- ⚡ LIGHTNING -->
+    <FrameLayout
+        android:id="@+id/lightningContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <!-- 🌊 WAVES -->
+    <ImageView android:id="@+id/wave1" android:layout_width="2000dp" android:layout_height="260dp" android:layout_gravity="bottom" android:src="@drawable/wave" android:scaleType="fitXY"/>
+    <ImageView android:id="@+id/wave2" android:layout_width="2000dp" android:layout_height="260dp" android:layout_gravity="bottom" android:src="@drawable/wave" android:alpha="0.7" android:scaleType="fitXY"/>
+    <ImageView android:id="@+id/wave3" android:layout_width="2000dp" android:layout_height="260dp" android:layout_gravity="bottom" android:src="@drawable/wave" android:alpha="0.5" android:scaleType="fitXY"/>
+    <ImageView android:id="@+id/wave4" android:layout_width="2000dp" android:layout_height="260dp" android:layout_gravity="bottom" android:src="@drawable/wave" android:alpha="0.4" android:scaleType="fitXY"/>
+
+    <!-- UI -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_margin="16dp"
+        android:background="#40FFFFFF">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌧 Flood Predictor"
+            android:textSize="24sp"
+            android:textColor="#000"/>
+
+        <EditText
+            android:id="@+id/cityInput"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter City"/>
+
+        <Button
+            android:id="@+id/predictBtn"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Check Risk"/>
+
+    </LinearLayout>
+
+</FrameLayout>
